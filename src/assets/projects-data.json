@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Developer Vulnerability Scanner",
+      "description": "A security scanning tool that identifies OWASP Top 10 vulnerabilities in codebases before deployment.",
+      "longDescription": "A comprehensive full-stack security application that scans code repositories for potential vulnerabilities and security risks. The tool analyzes code patterns, dependencies, and configurations to provide developers with detailed security reports and recommendations. Features include automated scanning, vulnerability categorization, and actionable remediation suggestions to help teams maintain secure coding practices throughout the development lifecycle.",
+      "image": "/images/projects/DVS2.png",
+      "technologies": ["React", "FastAPI", "PostgreSQL", "Python", "Redis", "Tailwind", "Docker"],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/mahi7000/Developer_Vulnerability_Scanner",
+      "hasDemo": false,
+      "featured": true,
+      "category": "fullstack"
+    },
+    {
+      "id": 2,
+      "title": "INSA Landing Page Clone",
+      "description": "A responsive clone of INSA's official landing page with authentication pages.",
+      "longDescription": "A pixel-perfect recreation of INSA's landing page featuring modern design principles and responsive layouts. The project includes fully functional login and signup pages with form validation, smooth animations, and mobile-optimized interfaces. Built with attention to detail to match the original design while implementing clean, maintainable code architecture.",
+      "image": "/images/projects/Insa_clone.png",
+      "technologies": ["React", "Node.js", "Tailwind CSS", "PostgreSQL"],
+      "liveUrl": "https://insa-clone.vercel.app/",
+      "githubUrl": "https://github.com/mahi7000/insa_clone",
+      "hasDemo": true,
+      "featured": false,
+      "category": "frontend"
+    },
+    {
+      "id": 3,
+      "title": "Macbook Landing Page Clone",
+      "description": "An interactive Apple Macbook landing page clone with smooth animations and modern UI.",
+      "longDescription": "A visually stunning recreation of Apple's Macbook landing page featuring smooth scroll animations, interactive elements, and GSAP-powered transitions. The project demonstrates advanced frontend techniques including parallax effects, timeline animations, and responsive design that adapts perfectly across all device sizes. Focuses on delivering a premium user experience with attention to micro-interactions and visual details.",
+      "image": "/images/projects/Macbook.png",
+      "technologies": ["React", "TypeScript", "Tailwind CSS", "Vite", "GSAP", "Three.js"],
+      "liveUrl": "https://macbook-landing-iota.vercel.app/",
+      "githubUrl": "https://github.com/mahi7000/gsap-macbook-landing",
+      "hasDemo": true,
+      "featured": false,
+      "category": "frontend"
+    },
+    {
+      "id": 4,
+      "title": "Negest - E-commerce Web App",
+      "description": "A full-featured e-commerce platform with product management and shopping cart functionality.",
+      "longDescription": "A complete e-commerce solution built with the MERN stack, featuring user authentication, product catalog management, shopping cart functionality, and order processing. The application includes admin dashboard for inventory management, user-friendly product browsing interface, and secure payment integration. Designed to provide a seamless shopping experience with responsive design and intuitive navigation.",
+      "image": "/images/projects/Negest.png",
+      "technologies": ["React", "Node.js", "MongoDB", "Javascript", "Vite"],
+      "liveUrl": "https://negest.netlify.app/",
+      "githubUrl": "https://github.com/mahi7000/Negest",
+      "hasDemo": true,
+      "featured": false,
+      "category": "fullstack"
+    }
+  ]
+}
